@@ -413,4 +413,52 @@ export const LESSON_SLIDES: LessonSlide[] = [
       },
     ],
   },
+  {
+    id: 'slide-13',
+    slideNumber: 13,
+    type: 'unjumble',
+    title: 'Practice 3: Unjumble Sentences',
+    sidebarLabel: 'Practice 3: Unjumble',
+    sectionTag: 'Practice',
+    isInteractive: true,
+    activityTitle: 'Complaining at a restaurant',
+    instructions: 'Select words in order to rearrange each sentence into its correct order.',
+    items: [
+      {
+        id: 'unj-1',
+        sentence: 'This dish is too spicy.',
+        words: ['spicy.', 'is', 'This', 'too', 'dish'],
+      },
+      {
+        id: 'unj-2',
+        sentence: "There's a mistake with my order.",
+        words: ['my', 'mistake', "There's", 'order.', 'with', 'a'],
+      },
+      {
+        id: 'unj-3',
+        sentence: 'The chicken sandwich is too spicy.',
+        words: ['sandwich', 'too', 'The', 'spicy.', 'is', 'chicken'],
+      },
+      {
+        id: 'unj-4',
+        sentence: 'The food is completely cold.',
+        words: ['cold.', 'food', 'completely', 'is', 'The'],
+      },
+      {
+        id: 'unj-5',
+        sentence: 'The steak is overcooked.',
+        words: ['overcooked.', 'steak', 'The', 'is'],
+      },
+      {
+        id: 'unj-6',
+        sentence: 'The steak is undercooked.',
+        words: ['is', 'The', 'undercooked.', 'steak'],
+      },
+      {
+        id: 'unj-7',
+        sentence: 'This is the wrong order.',
+        words: ['wrong', 'is', 'order.', 'This', 'the'],
+      },
+    ],
+  },
 ];
