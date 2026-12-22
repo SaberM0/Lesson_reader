@@ -4,8 +4,9 @@ A production-quality, responsive interactive digital lesson reader built with **
 
 ---
 
-<img width="1917" height="906" alt="Capture d&#39;écran 2026-12-22 103841" src="https://github.com/user-attachments/assets/8a2156b2-e8b1-4b35-9016-a12fbe61019c" />
 <img width="1917" height="912" alt="Capture d&#39;écran 2026-12-22 103827" src="https://github.com/user-attachments/assets/bcecdaf5-3d22-4a49-bb8f-b91697edc58b" />
+
+<img width="1917" height="906" alt="Capture d&#39;écran 2026-12-22 103841" src="https://github.com/user-attachments/assets/8a2156b2-e8b1-4b35-9016-a12fbe61019c" />
 
 
 ## Features
