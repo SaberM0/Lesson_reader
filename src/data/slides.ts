@@ -549,4 +549,15 @@ export const LESSON_SLIDES: LessonSlide[] = [
       'I would like…',
     ],
   },
+  {
+    id: 'slide-17',
+    slideNumber: 17,
+    type: 'reflection',
+    title: 'Lesson Reflection & Wrap-Up',
+    sidebarLabel: 'Wrap-Up & Reflection',
+    sectionTag: 'Wrap-Up',
+    isInteractive: true,
+    question: 'What is a new word / expression have you learnt today?',
+    closingText: 'Thanks',
+  },
 ];
