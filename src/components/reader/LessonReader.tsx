@@ -118,9 +118,6 @@ export function LessonReader() {
                 {LESSON_META.level} • {LESSON_META.unit}
               </span>
               <div className="bec-keyboard-hint">
-                <span>Navigate:</span>
-                <kbd className="bec-kbd">←</kbd>
-                <kbd className="bec-kbd">→</kbd>
                 {isFullscreen && (
                   <>
                     <span>Exit fullscreen:</span>
