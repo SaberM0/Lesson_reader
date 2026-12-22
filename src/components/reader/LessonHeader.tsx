@@ -41,7 +41,15 @@ export function LessonHeader({
           <Layers size={18} />
         </div>
         <div className="bec-brand-text">
-          <span className="bec-brand-name">{brandName}</span>
+          <span className="bec-brand-name">
+            {brandName === 'Boston English Center' ? (
+              <>
+                Boston <span className="bec-brand-name__accent">English Center</span>
+              </>
+            ) : (
+              brandName
+            )}
+          </span>
           <span className="bec-brand-lesson">{lessonTitle}</span>
         </div>
       </div>

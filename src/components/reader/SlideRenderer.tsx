@@ -76,7 +76,7 @@ export function SlideRenderer({
               <h2 className="slide-cover__title">{slide.mainTitle}</h2>
             </div>
             <div className="slide-cover__cta">
-              <Button variant="success" size="lg" onClick={onStartLesson}>
+              <Button variant="primary" size="lg" onClick={onStartLesson}>
                 Start Lesson
                 <ArrowRight size={18} aria-hidden="true" />
               </Button>
