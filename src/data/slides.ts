@@ -148,4 +148,74 @@ export const LESSON_SLIDES: LessonSlide[] = [
       { id: 'v1-10', word: 'make sure', meaning: 'check carefully' },
     ],
   },
+  {
+    id: 'slide-7',
+    slideNumber: 7,
+    type: 'mixed-quiz',
+    title: 'Practice 2: Watch again & do the quiz',
+    sidebarLabel: 'Practice 2: Comprehension Quiz',
+    sectionTag: 'Practice',
+    isInteractive: true,
+    instructions: 'Watch again & do the quiz:',
+    multipleChoice: [
+      {
+        id: 'mq-1',
+        prompt: '1. What was wrong with the pasta?',
+        options: [
+          { id: 'a', label: 'a', text: 'It was too spicy' },
+          { id: 'b', label: 'b', text: 'It was cold' },
+          { id: 'c', label: 'c', text: 'It was expensive' },
+        ],
+        correctOptionId: 'b',
+      },
+      {
+        id: 'mq-2',
+        prompt: '2. What did the waiter offer the customer?',
+        options: [
+          { id: 'a', label: 'a', text: 'A dessert' },
+          { id: 'b', label: 'b', text: 'A free drink' },
+          { id: 'c', label: 'c', text: 'Another table' },
+        ],
+        correctOptionId: 'b',
+      },
+      {
+        id: 'mq-3',
+        prompt: '3. What happened at the end?',
+        options: [
+          { id: 'a', label: 'a', text: 'The customer left angry' },
+          { id: 'b', label: 'b', text: 'The food stayed cold' },
+          { id: 'c', label: 'c', text: 'The restaurant removed the dish from the bill' },
+        ],
+        correctOptionId: 'c',
+      },
+    ],
+    fillInTheBlank: [
+      {
+        id: 'fb-4',
+        before: '4. The chicken pasta was',
+        after: '.',
+        correctAnswer: 'cold',
+        acceptedAnswers: ['cold'],
+      },
+      {
+        id: 'fb-5',
+        before: '5. The waiter offered a free',
+        after: '.',
+        correctAnswer: 'drink',
+        acceptedAnswers: ['drink'],
+      },
+    ],
+    trueOrFalse: [
+      {
+        id: 'tf-6',
+        statement: '6. The customer asked for a different dish.',
+        correctAnswer: false,
+      },
+      {
+        id: 'tf-7',
+        statement: '7. The waiter listened politely and solved the problem.',
+        correctAnswer: true,
+      },
+    ],
+  },
 ];
