@@ -43,13 +43,19 @@
 }
 
 .bec-btn--primary {
-  background-color: var(--color-brand);
+  background: linear-gradient(135deg, var(--color-brand), var(--color-forest));
   color: var(--color-text-inverse);
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+  box-shadow: 0 4px 14px rgba(18, 56, 38, 0.22);
 }
 
 .bec-btn--primary:hover:not(:disabled) {
-  background-color: var(--color-brand-hover);
+  background: linear-gradient(135deg, var(--color-brand-hover), var(--color-forest-deep));
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(18, 56, 38, 0.28);
+}
+
+.bec-btn--primary:active:not(:disabled) {
+  transform: translateY(0);
 }
 
 .bec-btn--secondary {
@@ -60,8 +66,8 @@
 }
 
 .bec-btn--secondary:hover:not(:disabled) {
-  background-color: var(--color-bg-subtle);
-  border-color: var(--color-text-muted);
+  background-color: var(--color-sand-soft);
+  border-color: var(--color-sand);
 }
 
 .bec-btn--outline {

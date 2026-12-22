@@ -14,23 +14,25 @@
 .slide-tag {
   display: inline-flex;
   align-self: flex-start;
-  padding: 0.25rem 0.625rem;
+  padding: 0.25rem 0.75rem;
   border-radius: var(--radius-full);
-  background-color: var(--color-brand-soft);
-  color: var(--color-brand);
+  background-color: var(--color-sand-soft);
+  border: 1px solid var(--color-sand-border);
+  color: var(--color-forest);
   font-size: 0.6875rem;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.09em;
 }
 
 .slide-title {
   margin: 0;
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 700;
   color: var(--color-text-primary);
   letter-spacing: -0.02em;
-  line-height: 1.25;
+  line-height: 1.22;
 }
 
 .slide-subtitle {
@@ -42,16 +44,31 @@
 /* Cover Slide (Slide 1) */
 .slide-cover {
   display: grid;
-  grid-template-columns: 72px 1fr;
-  min-height: 440px;
+  grid-template-columns: 84px 1fr;
+  min-height: 448px;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid var(--color-border);
-  background-color: #f9fafb;
+  border: 1px solid var(--color-sand-border);
+  background: linear-gradient(145deg, #ffffff 0%, var(--color-sand-soft) 100%);
+  box-shadow: var(--shadow-sm);
 }
 
 .slide-cover__bar {
-  background-color: var(--color-forest);
+  background: linear-gradient(180deg, var(--color-forest) 0%, var(--color-forest-deep) 100%);
+  position: relative;
+}
+
+.slide-cover__bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(176, 141, 87, 0.12),
+    rgba(176, 141, 87, 0.12) 2px,
+    transparent 2px,
+    transparent 14px
+  );
 }
 
 .slide-cover__content {
@@ -65,8 +82,14 @@
   text-align: center;
   color: var(--color-forest);
   font-weight: 800;
-  font-size: 0.9375rem;
-  line-height: 1.5;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--color-sand-border);
+  align-self: center;
 }
 
 .slide-cover__hero {
@@ -74,21 +97,26 @@
 }
 
 .slide-cover__lesson {
-  display: block;
-  font-size: 0.875rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-forest-soft);
+  border: 1px solid var(--color-forest-border);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   color: var(--color-forest);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.875rem;
 }
 
 .slide-cover__title {
   margin: 0;
-  font-size: clamp(2.125rem, 4.5vw, 3.25rem);
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.6vw, 3.375rem);
+  font-weight: 700;
   color: var(--color-forest);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
 }
 
 .slide-cover__cta {
@@ -100,16 +128,16 @@
 /* Objectives Slide (Slide 2) */
 .slide-objectives {
   display: grid;
-  grid-template-columns: 36px 1fr;
+  grid-template-columns: 40px 1fr;
   min-height: 420px;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid var(--color-border);
-  background-color: #f9fafb;
+  border: 1px solid var(--color-sand-border);
+  background: linear-gradient(145deg, #ffffff 0%, var(--color-sand-soft) 100%);
 }
 
 .slide-objectives__bar {
-  background-color: var(--color-forest);
+  background: linear-gradient(180deg, var(--color-forest) 0%, var(--color-brand) 100%);
 }
 
 .slide-objectives__content {
@@ -121,8 +149,9 @@
 
 .slide-objectives__title {
   margin: 0;
+  font-family: var(--font-display);
   font-size: clamp(1.75rem, 3vw, 2.375rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--color-forest);
   line-height: 1.15;
 }
@@ -180,7 +209,13 @@
   padding: var(--space-4);
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
-  background-color: var(--color-bg-app);
+  background-color: var(--color-sand-soft);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.slide-discussion-card:hover {
+  border-color: var(--color-sand);
+  transform: translateY(-1px);
 }
 
 .slide-discussion-num {

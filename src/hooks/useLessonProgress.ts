@@ -5,12 +5,11 @@ import { loadLessonState, saveLessonState } from '../utils/progress';
 export function useLessonProgress(lessonId: string, slides: LessonSlide[]) {
   const [state, setState] = useState(() => {
     const loaded = loadLessonState(lessonId);
-    const clampedIndex = Math.max(0, Math.min(slides.length - 1, loaded.currentSlideIndex));
-    const initialSlideId = slides[clampedIndex]?.id;
+    const initialSlideId = slides[0]?.id;
     const visited = new Set(loaded.visitedSlideIds);
     if (initialSlideId) visited.add(initialSlideId);
     return {
-      currentSlideIndex: clampedIndex,
+      currentSlideIndex: 0,
       visitedSlideIds: Array.from(visited),
       completedActivityIds: loaded.completedActivityIds,
     };

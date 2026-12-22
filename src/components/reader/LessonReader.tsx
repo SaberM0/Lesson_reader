@@ -99,7 +99,7 @@ export function LessonReader() {
               aria-label={`Slide ${activeSlide.slideNumber}: ${activeSlide.title}`}
             >
               <div className="bec-slide-frame__accent" aria-hidden="true" />
-              <div className="bec-slide-frame__body">
+              <div key={activeSlide.id} className="bec-slide-frame__body">
                 <SlideRenderer
                   lessonId={LESSON_META.id}
                   slide={activeSlide}
