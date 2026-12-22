@@ -265,4 +265,75 @@ export const LESSON_SLIDES: LessonSlide[] = [
       { id: 'd2-11', speaker: 'Customer', text: "That sounds good. I'm looking forward to it." },
     ],
   },
+  {
+    id: 'slide-10',
+    slideNumber: 10,
+    type: 'listening-quiz',
+    title: 'Listening: Undercooked Steak Surprise',
+    sidebarLabel: 'Listening: Steak Surprise',
+    sectionTag: 'Listening',
+    isInteractive: true,
+    instructions: 'Listen and Choose the Correct Answer.',
+    dialogueTitle: 'Undercooked Steak Surprise',
+    dialogueLines: [
+      { id: 'l-1', speaker: 'Customer', text: 'Excuse me, I ordered my steak medium, but it’s almost rare.' },
+      { id: 'l-2', speaker: 'Waiter', text: 'I apologize for that. Would you like me to have it cooked a bit more?' },
+      { id: 'l-3', speaker: 'Customer', text: 'Yes, I would appreciate that. Thank you.' },
+      { id: 'l-4', speaker: 'Waiter', text: 'No problem. I’ll take it back to the kitchen right away.' },
+      { id: 'l-5', speaker: 'Customer', text: "Thanks. While you're at it, could you also bring me some fresh fries?" },
+      { id: 'l-6', speaker: 'Waiter', text: 'Certainly, I’ll have everything sorted for you as quickly as possible.' },
+    ],
+    questions: [
+      {
+        id: 'lq-1',
+        prompt: 'How did the customer want the steak cooked?',
+        options: [
+          { id: 'a', label: 'a', text: 'Rare' },
+          { id: 'b', label: 'b', text: 'Medium' },
+          { id: 'c', label: 'c', text: 'Well done' },
+        ],
+        correctOptionId: 'b',
+      },
+      {
+        id: 'lq-2',
+        prompt: 'What was wrong with the steak?',
+        options: [
+          { id: 'a', label: 'a', text: 'It was cold' },
+          { id: 'b', label: 'b', text: 'It was burned' },
+          { id: 'c', label: 'c', text: 'It was almost rare' },
+        ],
+        correctOptionId: 'c',
+      },
+      {
+        id: 'lq-3',
+        prompt: 'What did the waiter do?',
+        options: [
+          { id: 'a', label: 'a', text: 'Ignored the customer' },
+          { id: 'b', label: 'b', text: 'Apologized and offered help' },
+          { id: 'c', label: 'c', text: 'Changed the table' },
+        ],
+        correctOptionId: 'b',
+      },
+      {
+        id: 'lq-4',
+        prompt: 'What else did the customer ask for?',
+        options: [
+          { id: 'a', label: 'a', text: 'Salad' },
+          { id: 'b', label: 'b', text: 'Soup' },
+          { id: 'c', label: 'c', text: 'Fresh fries' },
+        ],
+        correctOptionId: 'c',
+      },
+      {
+        id: 'lq-5',
+        prompt: 'Where would the waiter take the steak?',
+        options: [
+          { id: 'a', label: 'a', text: 'To the manager' },
+          { id: 'b', label: 'b', text: 'To the kitchen' },
+          { id: 'c', label: 'c', text: 'To another customer' },
+        ],
+        correctOptionId: 'b',
+      },
+    ],
+  },
 ];
