@@ -80,4 +80,20 @@ export const LESSON_SLIDES: LessonSlide[] = [
       },
     ],
   },
+  {
+    id: 'slide-4',
+    slideNumber: 4,
+    type: 'discussion',
+    title: 'Discussion: Restaurant Complaints',
+    sidebarLabel: 'Discussion',
+    sectionTag: 'Speaking',
+    topic: 'Restaurant Complaints',
+    questions: [
+      'What problems can people have in restaurants?',
+      'Have you ever received cold or bad food in a restaurant?',
+      'What do you usually do when there is a problem with your order?',
+      'Is it important for waiters to be polite? Why?',
+      'How should restaurants respond to customer complaints?',
+    ],
+  },
 ];
